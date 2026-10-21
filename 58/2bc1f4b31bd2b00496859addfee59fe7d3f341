@@ -1,0 +1,35 @@
+scripts/dirs.sh
+  s_4a9b4580662aef::t_d7ece7ebfd46bc 1-10
+assets/log-template.md
+  s_4a9b4580662aef::t_17d7939b009bdb 3
+scripts/machine-state.sh
+  s_4a9b4580662aef::t_3ee9f4ddb14b30 5-6,9-12,20
+scripts/open-log.sh
+  s_4a9b4580662aef::t_cd3bf2795ae223 2,6-10,35,44-45,55,57
+skills/coordinator/SKILL.md
+  s_4a9b4580662aef::t_cce3dbe9481dff 1-269
+skills/end-coordination/SKILL.md
+  s_4a9b4580662aef::t_cb9f0d3b6cc5bb 1-75
+skills/end-orchestration/SKILL.md
+  s_4a9b4580662aef::t_e58c68dbd9e4d7 10,22-24
+skills/orchestrator/SKILL.md
+  s_4a9b4580662aef::t_93a623c48332db 11-13,25-31,85
+tests/skill-aliases.sh
+  s_4a9b4580662aef::t_33ffd96918881c 1-21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "582bc1f4b31bd2b00496859addfee59fe7d3f341",
+  "prompts": {},
+  "sessions": {
+    "s_4a9b4580662aef": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d6450f89-3431-486a-8fbb-018b1996ae16",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
