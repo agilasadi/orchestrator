@@ -1,0 +1,31 @@
+hooks/register.tsx
+  s_6801bd97b3812e::t_230fe73823676d 24
+  s_6801bd97b3812e::t_96812b92798851 221-223
+  s_6801bd97b3812e::t_8fb6efe9b62412 45-46
+  s_6801bd97b3812e::t_59750592182a45 38
+  s_6801bd97b3812e::t_cb72d00e466220 380-385,387-389
+  s_6801bd97b3812e::t_bd19173b4b0635 164
+README.md
+  s_6801bd97b3812e::t_7a985a2f9deabc 161-162
+types/index.d.ts
+  s_6801bd97b3812e::t_f69cd752eabad1 18
+tests/goals-band.test.ts
+  s_6801bd97b3812e::t_25db534261a22d 507-508,510-533
+  s_6801bd97b3812e::t_9d9fe9ef240f61 39-41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "beb6ba7013bb6f539960ea801c2337d6198ac7f4",
+  "prompts": {},
+  "sessions": {
+    "s_6801bd97b3812e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "08c65e23-2816-4cbd-81af-652160077980",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
