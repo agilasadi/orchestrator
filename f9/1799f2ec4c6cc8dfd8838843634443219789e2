@@ -1,0 +1,59 @@
+INSTALL.md
+  s_99ef801857d279::t_dc09efeefac32f 4-5,121,138-139
+README.md
+  s_99ef801857d279::t_ca48fc021d5c29 11-13,32-33,80,112-133,140,144,148-151,160-161,224-225,227
+assets/builds-README.md
+  s_99ef801857d279::t_26fd9626252936 1-78
+assets/log-template.md
+  s_99ef801857d279::t_66561fc44c1536 9,12-14
+hooks/goal-groups.test.ts
+  s_99ef801857d279::t_07a09c5e3b3499 3-12,14-21,30-57,71,95-100
+hooks/goal-groups.ts
+  s_99ef801857d279::t_95af401d3b4853 1-2,13-19,59-62
+hooks/parse-goals.test.ts
+  s_99ef801857d279::t_51c49dbd22eb3d 25-26,32,35,41,44,52-77,89,95
+hooks/parse-goals.ts
+  s_99ef801857d279::t_dec113e3d4c75f 1,5-7,22-23,31
+hooks/register.tsx
+  s_99ef801857d279::t_39177c8c6c8149 6-15,296-297,301-302,316-323,372
+scripts/machine-state.sh
+  s_99ef801857d279::t_94e149d1f3a31f 3-4,74-82
+scripts/switch-build.sh
+  s_99ef801857d279::t_cd426a63a37ae5 1-677
+skills/coordinator/SKILL.md
+  s_99ef801857d279::t_fd543b0991d72c 14,30-31,33-37,44-48,78-84,86-87,109-113,124-125,145-147,194-195,198-202,206-207,267-268
+skills/end-coordination/SKILL.md
+  s_99ef801857d279::t_783085b4cb1d8e 17-19,24-25,29,41,51-56,70-71,80-82
+skills/end-orchestration/SKILL.md
+  s_99ef801857d279::t_84b33e01a8baf9 17-19,24-25,29,41,51-56,70-71,80-82
+skills/handoff/SKILL.md
+  s_99ef801857d279::t_9aedd8d6b1b599 27
+skills/orchestrator/SKILL.md
+  s_99ef801857d279::t_6b80e4a09b6a71 14,30-31,33-37,44-48,78-84,86-87,109-113,124-125,145-147,194-195,198-202,206-207,267-268
+skills/switch-build/SKILL.md
+  s_99ef801857d279::t_7032aa05b5d27f 1-34
+tests/fixtures/band-trees.ts
+  s_99ef801857d279::t_b4929af069f939 91-106,126-136,217-223,352-367,395-405,477-483,611-626,650-660,745-751
+tests/fixtures/coordinator-log.ts
+  s_99ef801857d279::t_38d404d9419e84 12-13,18
+tests/goals-band.test.ts
+  s_99ef801857d279::t_a675219b8c7c28 34,37,169-171,175,177,220,226-227,230-236,242,367,373-384
+types/index.d.ts
+  s_99ef801857d279::t_b30c0ae9abd791 1-10
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f91799f2ec4c6cc8dfd8838843634443219789e2",
+  "prompts": {},
+  "sessions": {
+    "s_99ef801857d279": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aeb5f8b6-d67a-4bab-95be-f7143afe5d6a",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
