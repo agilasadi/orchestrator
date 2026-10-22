@@ -1,0 +1,19 @@
+skills/coordinator/SKILL.md
+  s_5d80d90c911016::t_e507cc7a38f909 292-295
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df8d074207208a8cfefcbd228152a208644d8386",
+  "prompts": {},
+  "sessions": {
+    "s_5d80d90c911016": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1fcea679-b4b3-4bf4-8e26-61a2389001a1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
