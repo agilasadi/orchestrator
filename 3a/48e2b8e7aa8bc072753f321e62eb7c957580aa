@@ -1,0 +1,54 @@
+hooks/note-links.ts
+  s_b8e854a504e0f3::t_65430f498c4e49 20-49
+scripts/goals.sh
+  s_b8e854a504e0f3::t_dfbc72d0d0216d 1-382,385
+  s_b8e854a504e0f3::t_81fd3ebdfb1797 383-384,386-387
+hooks/parse-goals.ts
+  s_b8e854a504e0f3::t_1b3e489fdc204e 7-8,11-14,16-30
+hooks/parse-goals.test.ts
+  s_b8e854a504e0f3::t_b7fea600504e53 3,5-7,9,11-15,18,20-23,25,30-31,33-34,38-40,44,46-47,50-51
+README.md
+  s_b8e854a504e0f3::t_a5df14b3a2e9cf 26-28,78,111-112,145,147-149,151-155,158-171,176,178,181,183-184,189-192,197-199,256
+assets/log-template.md
+  s_b8e854a504e0f3::t_04bd7d62dac728 9-10
+hooks/note-links.test.ts
+  s_b8e854a504e0f3::t_74283121d65ca1 3,35-68
+hooks/register.tsx
+  s_b8e854a504e0f3::t_c4e2972e395c1f 16-18,52-53,55,90-91,95,203-206,272,276-278,280-283,285-287,291,294,302,305,314,330-341,349-351,358,367,371,379,381-387,425
+hooks/reply-check.test.ts
+  s_b8e854a504e0f3::t_dda05f2c58da7a 30-45,47,51
+hooks/reply-check.ts
+  s_b8e854a504e0f3::t_6334d49c939e36 13,20-31,33,51
+scripts/pickup.sh
+  s_b8e854a504e0f3::t_8dde250b6d70f1 2-3,13,31-32
+skills/coordinator/SKILL.md
+  s_b8e854a504e0f3::t_788438938a4056 12,27-35,41-42,47-48,92-93,179-187,240,242-245
+skills/orchestrator/SKILL.md
+  s_b8e854a504e0f3::t_547a4b5dad8eb1 12,27-35,41-42,47-48,92-93,179-187,240,242-245
+tests/fixtures/goals-file.ts
+  s_b8e854a504e0f3::t_0816d48a26805b 3,9-23,26-35,38-54
+tests/goals-band.test.ts
+  s_b8e854a504e0f3::t_d6f82e40b12e2d 7-8,12,15-17,32-42,50-53,58,66,87,90,106-109,138-140,148,151-152,156,293,295-297,302-305,307,341,356,366,370,375,408,411-412,414,416-434,475,557,565,575,597-598,610,616,738,747,750-756,759-760,764-777,781,785-787,791-792,795,798,801-802,804,806,810,815,819-820,823,828,831,861-863,883-884,887,890,922
+tests/press-text.test.ts
+  s_b8e854a504e0f3::t_5717ebd3729ae1 5,10,15,25-28
+tests/scripts.sh
+  s_b8e854a504e0f3::t_3d43b4077c2747 79,81-87,109-119,138-233,269-271
+tests/skill-aliases.sh
+  s_b8e854a504e0f3::t_147b8a5ea8a077 18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3a48e2b8e7aa8bc072753f321e62eb7c957580aa",
+  "prompts": {},
+  "sessions": {
+    "s_b8e854a504e0f3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "f383c248-d185-41ce-be7b-5c968ff26ae8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
