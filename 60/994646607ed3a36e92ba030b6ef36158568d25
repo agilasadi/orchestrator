@@ -1,0 +1,27 @@
+README.md
+  s_1b795a77769127::t_b3bf2327037a52 188-189
+scripts/goals.sh
+  s_1b795a77769127::t_74ada9e9618db5 18
+  s_1b795a77769127::t_43b82c89e9f73a 547
+tests/scripts.sh
+  s_1b795a77769127::t_493ca68c755a7b 275-277
+  s_1b795a77769127::t_78fa4184703377 362-364
+hooks/reply-check.test.ts
+  s_1b795a77769127::t_445b7bb9d0a402 92,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "60994646607ed3a36e92ba030b6ef36158568d25",
+  "prompts": {},
+  "sessions": {
+    "s_1b795a77769127": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7498d568-d4a5-4c04-b3cf-52216bb61fb6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
