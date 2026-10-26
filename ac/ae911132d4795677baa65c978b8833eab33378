@@ -1,0 +1,31 @@
+tests/goals-band.test.ts
+  s_1b795a77769127::t_0a41860d980a8a 373,378,382-405
+  s_1b795a77769127::t_91d0ccd46ab0aa 478-479,484-485,488-489,496-498
+  s_1b795a77769127::t_a7aa5cbb2feb76 589-590,597,605
+  s_1b795a77769127::t_c5f6fa330b4f28 406,408-425
+  s_1b795a77769127::t_ec164f496ca224 407
+README.md
+  s_1b795a77769127::t_9dbc99ffe5103c 10,189-191
+hooks/note-links.test.ts
+  s_1b795a77769127::t_b715ec633d4ee8 3,69-79
+hooks/note-links.ts
+  s_1b795a77769127::t_949bd3b1f62cb9 21-24,26,30-39
+hooks/register.tsx
+  s_1b795a77769127::t_de00c836254a4b 16,291-302,305,320-326
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "acae911132d4795677baa65c978b8833eab33378",
+  "prompts": {},
+  "sessions": {
+    "s_1b795a77769127": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7498d568-d4a5-4c04-b3cf-52216bb61fb6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
