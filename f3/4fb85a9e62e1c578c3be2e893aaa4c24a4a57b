@@ -1,0 +1,77 @@
+scripts/goals.sh
+  s_1b795a77769127::t_74ada9e9618db5 18
+  s_1b795a77769127::t_43b82c89e9f73a 547
+hooks/reply-check.test.ts
+  s_1b795a77769127::t_445b7bb9d0a402 92,94
+tests/scripts.sh
+  s_1b795a77769127::t_493ca68c755a7b 275-277
+  s_1b795a77769127::t_78fa4184703377 362-364
+README.md
+  s_1b795a77769127::t_b3bf2327037a52 188-189
+hooks/dirs.js
+  s_1b795a77769127::t_5926ff47c1c91a 1-20
+hooks/dirs.test.js
+  s_1b795a77769127::t_0e99fe202d972f 1-29
+hooks/goal-groups.js
+  s_1b795a77769127::t_1a49c038f18cf7 1-107
+hooks/goal-groups.test.js
+  s_1b795a77769127::t_0921b8298b5368 1-88
+hooks/note-links.js
+  s_1b795a77769127::t_309d0ee72ad7cf 1-75
+hooks/note-links.test.js
+  s_1b795a77769127::t_b81e1ccd00849e 1-70
+hooks/own-calls.js
+  s_1b795a77769127::t_194e5b27562746 1-140
+hooks/own-calls.test.js
+  s_1b795a77769127::t_5cea67c041c0c5 1-95
+hooks/parse-goals.js
+  s_1b795a77769127::t_cd74a027291a57 1-40
+hooks/parse-goals.test.js
+  s_1b795a77769127::t_026904153e9e78 1-63
+hooks/pressable-text.js
+  s_1b795a77769127::t_2484d79d1f66bf 1-12
+hooks/ref-files.js
+  s_1b795a77769127::t_5c52c1e452382e 1-22
+hooks/ref-files.test.js
+  s_1b795a77769127::t_85a58ff652af47 1-28
+hooks/register.js
+  s_1b795a77769127::t_e7417b4f4ed423 1-1044
+hooks/reply-check.js
+  s_1b795a77769127::t_7fc1d432aff8f9 1-83
+hooks/reply-check.test.js
+  s_1b795a77769127::t_02e44b29052a19 1-96
+hooks/session-title.js
+  s_1b795a77769127::t_a1aa3895b79102 1-8
+hooks/session-title.test.js
+  s_1b795a77769127::t_4f39118919c6a1 1-7
+hooks/slash-token.js
+  s_1b795a77769127::t_cb42c15ad081ba 1-6
+hooks/slash-token.test.js
+  s_1b795a77769127::t_9cc8b567d2a932 1-15
+tests/fixtures/band-trees.js
+  s_1b795a77769127::t_935c25f038434a 1-985
+tests/fixtures/goals-file.js
+  s_1b795a77769127::t_c0ba98db1d43c0 1-56
+tests/goals-band.test.js
+  s_1b795a77769127::t_5febb5be0ea296 1-2569
+tests/press-text.test.js
+  s_1b795a77769127::t_cfcaf67edbbc4c 1-189
+tests/ref-files.test.js
+  s_1b795a77769127::t_00003ff134d282 1-375
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f34fb85a9e62e1c578c3be2e893aaa4c24a4a57b",
+  "prompts": {},
+  "sessions": {
+    "s_1b795a77769127": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7498d568-d4a5-4c04-b3cf-52216bb61fb6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
