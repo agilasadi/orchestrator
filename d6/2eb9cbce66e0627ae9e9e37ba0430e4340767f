@@ -1,0 +1,69 @@
+tests/ref-files.test.ts
+  s_1b795a77769127::t_78c5d140b19792 1-166,169-186
+  s_1b795a77769127::t_830b5efdbb72f8 167-168
+hooks/ref-files.test.ts
+  s_1b795a77769127::t_e4e2c0b62461b7 1-30
+scripts/goals.sh
+  s_1b795a77769127::t_7eb1650f50de7c 233-242
+  s_1b795a77769127::t_88041153615db2 257
+  s_1b795a77769127::t_b2f2b9903a851b 230-232
+  s_1b795a77769127::t_8ef9622a351aa0 243-245,254-256
+  s_1b795a77769127::t_7f8dc48b118c52 258-260
+  s_6dbbd178b56f73::t_c5630f5e57da7e 6,8,38-40,45-46,77-78,82,91-92,102,108,118,192,200-201,246-253,261,266,334,336-337,340,346,358-359,364,397-398,434-435,448,452,471-476,499,704
+INSTALL.md
+  s_1b795a77769127::t_aa515cae84e5c8 92-94
+README.md
+  s_1b795a77769127::t_c95defa43b4b04 158,179-182,216-220,232-236,265-267
+hooks/dirs.test.ts
+  s_1b795a77769127::t_6127006b2001e8 3,27-34
+hooks/dirs.ts
+  s_1b795a77769127::t_c1ca098c10915f 2-3,10-20
+hooks/own-calls.test.ts
+  s_1b795a77769127::t_be2b3302518845 12,21,85-91
+hooks/own-calls.ts
+  s_1b795a77769127::t_105b813e5e7dc1 14,38-39,46
+hooks/parse-goals.test.ts
+  s_1b795a77769127::t_1fe187110a2678 53-60
+hooks/parse-goals.ts
+  s_1b795a77769127::t_191255d802a612 33
+hooks/ref-files.ts
+  s_1b795a77769127::t_ae5e9bcfaff47c 1-12
+hooks/register.tsx
+  s_1b795a77769127::t_b802e0ea0cc626 5,24,41,64-66,211,243-268,398-407,421,452,493,532
+scripts/dirs.sh
+  s_1b795a77769127::t_e8da4ed287f0e8 11-21
+scripts/open-log.sh
+  s_1b795a77769127::t_f9ec62fe76e096 11,36,38
+skills/coordinator/SKILL.md
+  s_1b795a77769127::t_879f7ff52ba32d 27-28,149-151
+skills/orchestrator/SKILL.md
+  s_1b795a77769127::t_eb8ef339bdb2e2 27-28,149-151
+tests/scripts.sh
+  s_1b795a77769127::t_3684861bf964dd 9,163,289-345,532-533,541-543
+types/index.d.ts
+  s_1b795a77769127::t_649b621ec71145 10,28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d62eb9cbce66e0627ae9e9e37ba0430e4340767f",
+  "prompts": {},
+  "sessions": {
+    "s_1b795a77769127": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7498d568-d4a5-4c04-b3cf-52216bb61fb6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    },
+    "s_6dbbd178b56f73": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-a9f0f112e264461f1",
+        "model": "unknown"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
