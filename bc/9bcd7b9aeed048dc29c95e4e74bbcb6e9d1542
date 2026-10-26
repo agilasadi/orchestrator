@@ -1,0 +1,29 @@
+hooks/own-calls.ts
+  s_1b795a77769127::t_67952358940e0f 3-20,22,24-121,126,128-133
+hooks/own-calls.test.ts
+  s_1b795a77769127::t_cc7e39e497a278 3,5-25,27-42,47,50-51,53-55,64-76,79-81
+hooks/register.tsx
+  s_1b795a77769127::t_e486b2d733d6ad 21-22,201-211,286,293-294
+hooks/reply-check.test.ts
+  s_1b795a77769127::t_84c3301b585759 79
+hooks/reply-check.ts
+  s_1b795a77769127::t_8b5eb2e027d3e7 63-64
+tests/goals-band.test.ts
+  s_1b795a77769127::t_3161694be5f6b9 1100-1122
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "bc9bcd7b9aeed048dc29c95e4e74bbcb6e9d1542",
+  "prompts": {},
+  "sessions": {
+    "s_1b795a77769127": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7498d568-d4a5-4c04-b3cf-52216bb61fb6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
