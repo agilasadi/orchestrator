@@ -1,0 +1,27 @@
+hooks/register.tsx
+  s_197c3d5e6b064a::t_a5194e3726116c 95,312-316,348
+scripts/goals.sh
+  s_197c3d5e6b064a::t_c9302660d2b9c6 89,732,740
+skills/start/SKILL.md
+  s_197c3d5e6b064a::t_05cbbf74fe3a40 169-171
+tests/goals-band.test.ts
+  s_197c3d5e6b064a::t_68ca28393c3e71 102,126,180,1073-1098
+tests/scripts.sh
+  s_197c3d5e6b064a::t_dda6dc7e168d36 652-658
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "81c517b420f23b90c8bc8c371829b9b04d463d00",
+  "prompts": {},
+  "sessions": {
+    "s_197c3d5e6b064a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4154d67-7bbe-4898-9196-13307190d464",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
