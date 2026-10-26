@@ -1,0 +1,44 @@
+skills/causes/SKILL.md
+  s_197c3d5e6b064a::t_71d3bdf7a81c4d 1-69
+scripts/causes.sh
+  s_197c3d5e6b064a::t_9ef957fa43c0b7 1-36
+scripts/goals.sh
+  s_197c3d5e6b064a::t_59d3ff8c669837 731-733,746
+  s_197c3d5e6b064a::t_a4f4a7b43c8e58 24-29,87-93,703-730,734-745,747-781,863-866
+INSTALL.md
+  s_197c3d5e6b064a::t_fd785a8c7696b5 4-5,152-153
+README.md
+  s_197c3d5e6b064a::t_b422a69e4ec331 26-29,91-92,95,167-169,207-234,264-265,306-311,314-315,346-347
+hooks/own-calls.ts
+  s_197c3d5e6b064a::t_ff6b4a7183a4e1 25
+hooks/register.tsx
+  s_197c3d5e6b064a::t_41e66bb3e6e806 25,231-238,310-311
+hooks/reply-check.test.ts
+  s_197c3d5e6b064a::t_d1793c718bb4fd 3,122-144
+hooks/reply-check.ts
+  s_197c3d5e6b064a::t_2789c75c427b29 18-20,67,71-90
+skills/end/SKILL.md
+  s_197c3d5e6b064a::t_fb04a7b0501459 5-6,13,19-21,35,41,46-47,50
+skills/start/SKILL.md
+  s_197c3d5e6b064a::t_8db6f3d488bdd1 58,159-168
+tests/goals-band.test.ts
+  s_197c3d5e6b064a::t_767049a211fc6f 79,88,101,160-165,1032-1071
+tests/scripts.sh
+  s_197c3d5e6b064a::t_db9a6ca41229a9 9,541,613-676
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0868cecee56a9dbb1c813e3342b58fa5e17c3bf3",
+  "prompts": {},
+  "sessions": {
+    "s_197c3d5e6b064a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a4154d67-7bbe-4898-9196-13307190d464",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
