@@ -1,0 +1,21 @@
+skills/coordinator/SKILL.md
+  s_1b795a77769127::t_14c6e5f1adb4c9 30-35,37-39,183-189,245
+skills/orchestrator/SKILL.md
+  s_1b795a77769127::t_9efe40fe4e588a 30-35,37-39,183-189,245
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d40270f5b1310f2ae813e9192b3c175d60b70f41",
+  "prompts": {},
+  "sessions": {
+    "s_1b795a77769127": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7498d568-d4a5-4c04-b3cf-52216bb61fb6",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
