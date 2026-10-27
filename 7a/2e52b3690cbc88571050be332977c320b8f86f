@@ -1,0 +1,55 @@
+INSTALL.md
+  s_50dd5f08cdcb27::t_309b878591d61a 20,30,147-153,165-173
+README.md
+  s_50dd5f08cdcb27::t_22014ea0e9ab99 6-7,19-23,39-41,89-90,96-99,118-136,145,266-268,291-300,304-305,328-331,369-371
+agents/coordinator.md
+  s_50dd5f08cdcb27::t_a1068689420122 1-252
+agents/worker.md
+  s_50dd5f08cdcb27::t_61734879e8b1c8 1-25
+scripts/open-log.sh
+  s_12487da12da6ae::t_9899bcd0e2d615 59
+skills/causes/SKILL.md
+  s_50dd5f08cdcb27::t_eb1475589d4192 4-6,10-12
+skills/causes/coordinator.md
+  s_50dd5f08cdcb27::t_63ba473100961a 1-53
+skills/end/SKILL.md
+  s_50dd5f08cdcb27::t_86f5eae0fa8d94 4-6,11-13
+skills/end/coordinator.md
+  s_50dd5f08cdcb27::t_0cc3bd25030158 1-75
+skills/handoff/SKILL.md
+  s_50dd5f08cdcb27::t_d15794d2da1ef5 4-6,10-12,14-15
+skills/handoff/coordinator.md
+  s_50dd5f08cdcb27::t_a86c9d5a118595 1-14
+skills/start/SKILL.md
+  s_50dd5f08cdcb27::t_c0f2f8a18da38a 4-7,12,14-16,20-55
+skills/switch/SKILL.md
+  s_50dd5f08cdcb27::t_b887124e835479 5-6,11-13
+skills/switch/coordinator.md
+  s_50dd5f08cdcb27::t_ef86c08910829f 1-26
+tests/scripts.sh
+  s_50dd5f08cdcb27::t_3d7734084815dd 547-554
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7a2e52b3690cbc88571050be332977c320b8f86f",
+  "prompts": {},
+  "sessions": {
+    "s_12487da12da6ae": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9ff47dfa-323f-4609-8087-4f46d6378697",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    },
+    "s_50dd5f08cdcb27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6078fce4-f5a0-4ad2-b584-a242c619ac5c",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
