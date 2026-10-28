@@ -1,0 +1,33 @@
+README.md
+  s_50dd5f08cdcb27::t_2ed45741e5658c 201-207,219-222,281-282
+agents/coordinator.md
+  s_50dd5f08cdcb27::t_87d587a4be225d 195-201
+hooks/goal-groups.test.ts
+  s_50dd5f08cdcb27::t_60fbb68d3b6942 9,88,93-98
+hooks/goal-groups.ts
+  s_50dd5f08cdcb27::t_d36356c45f98eb 10-12,87,91-96
+hooks/register.tsx
+  s_50dd5f08cdcb27::t_262bf468da4078 17,69,438,459,531
+scripts/goals.sh
+  s_50dd5f08cdcb27::t_0fd50db70080cf 36-40,221-222,225,230,236-259,358-359,361,522,570,585,589-602,826-829
+tests/ref-files.test.ts
+  s_50dd5f08cdcb27::t_4d568fb7f5c470 112-113,157
+tests/scripts.sh
+  s_50dd5f08cdcb27::t_3eeba5e252f852 125-126,133,140,173-175,177-181,183-185,217,223,225-226,241-242,245-246,255-256,258,261,269-270,274,276-277,279,281,283,285-286,288,291,295,297,300,302,305,324-325,328-330,354-355,379-385,387-388,393,395,411-412,414,422-425,497-501,506,510,512-514,517-518
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "be6e967912982ff28f454b07c2cae6cf7af4fd93",
+  "prompts": {},
+  "sessions": {
+    "s_50dd5f08cdcb27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6078fce4-f5a0-4ad2-b584-a242c619ac5c",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
