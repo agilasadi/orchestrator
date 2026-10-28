@@ -1,0 +1,25 @@
+README.md
+  s_50dd5f08cdcb27::t_c7d53959616214 147-148
+agents/coordinator.md
+  s_50dd5f08cdcb27::t_9293486bbb76e1 58-61,66-67,93-95
+scripts/pickup.sh
+  s_50dd5f08cdcb27::t_05462869c9eb1c 5-7,40-59
+tests/scripts.sh
+  s_50dd5f08cdcb27::t_eaf18ef37f9506 60-66,108-112
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "64ad3c9f07857ff809e2e7022d99127466de710a",
+  "prompts": {},
+  "sessions": {
+    "s_50dd5f08cdcb27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6078fce4-f5a0-4ad2-b584-a242c619ac5c",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
