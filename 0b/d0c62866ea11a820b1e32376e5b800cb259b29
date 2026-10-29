@@ -1,0 +1,31 @@
+hooks/relay.test.ts
+  s_50dd5f08cdcb27::t_0addf6a4294938 1-52
+hooks/register.tsx
+  s_50dd5f08cdcb27::t_b0d94f2d36a26d 23-24,79-81,105-107,272-283,349-354,357-361,363-383,400-407,410-419,435-438
+skills/start/SKILL.md
+  s_50dd5f08cdcb27::t_3d4511fa4333da 4-8,15-18,24-25,39-49
+hooks/relay.ts
+  s_50dd5f08cdcb27::t_10f669f9a19214 1-77
+tests/goals-band.test.ts
+  s_50dd5f08cdcb27::t_96f6eebbb69e5f 81,96,115,160-163,916-1091
+agents/coordinator.md
+  s_50dd5f08cdcb27::t_d44ab0e21a98fb 27-28
+README.md
+  s_50dd5f08cdcb27::t_3c3671173b4b81 123-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0bd0c62866ea11a820b1e32376e5b800cb259b29",
+  "prompts": {},
+  "sessions": {
+    "s_50dd5f08cdcb27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6078fce4-f5a0-4ad2-b584-a242c619ac5c",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
