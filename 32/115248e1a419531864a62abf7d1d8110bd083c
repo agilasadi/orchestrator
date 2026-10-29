@@ -1,0 +1,35 @@
+scripts/goals.sh
+  s_50dd5f08cdcb27::t_fe9d6ca658e6db 580-594,596,598-601
+  s_50dd5f08cdcb27::t_22cc6323c25d07 353-354
+  s_50dd5f08cdcb27::t_9242dae529d5c2 40,828
+README.md
+  s_50dd5f08cdcb27::t_a7a0ddf3330275 105-106,206-208,221-222
+agents/coordinator.md
+  s_50dd5f08cdcb27::t_33492cfb171337 202-203
+hooks/goal-groups.test.ts
+  s_50dd5f08cdcb27::t_9865f81adf471a 8-9,84-95
+hooks/goal-groups.ts
+  s_50dd5f08cdcb27::t_afdd823ac2a363 84-100
+hooks/register.tsx
+  s_50dd5f08cdcb27::t_c151e63c588be4 12,457,514,525
+tests/goals-band.test.ts
+  s_50dd5f08cdcb27::t_ca09190cdd9ffa 54,299-305,522,531
+tests/scripts.sh
+  s_50dd5f08cdcb27::t_08f65e48a38c52 182-184,220,243,262,271,275,277,280,282,284,286,289,292,303,331,356,388,394,415,519
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "32115248e1a419531864a62abf7d1d8110bd083c",
+  "prompts": {},
+  "sessions": {
+    "s_50dd5f08cdcb27": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6078fce4-f5a0-4ad2-b584-a242c619ac5c",
+        "model": "claude-fable-5-1"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
