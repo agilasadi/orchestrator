@@ -1,0 +1,22 @@
+README.md
+  s_a810f5fdbcb921::t_cb056f79bb8bb6 312
+tests/goals-band.test.ts
+  s_a810f5fdbcb921::t_7b6a4b660dad13 456,460-461
+  s_a810f5fdbcb921::t_0907b975f05629 1002-1003,1015,1019,1022
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "528adcdc325301d79725db7f6ff1e7ba0e39371f",
+  "prompts": {},
+  "sessions": {
+    "s_a810f5fdbcb921": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eb92680f-e2e1-4ecc-8f38-5c9d1244d670",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
