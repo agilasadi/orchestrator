@@ -1,0 +1,28 @@
+scripts/goals.sh
+  s_a810f5fdbcb921::t_7f181a6d7384bc 38
+README.md
+  s_a810f5fdbcb921::t_d8d7a023ade44f 203
+agents/coordinator.md
+  s_a810f5fdbcb921::t_77b2a7c9369d91 123-124
+  s_a810f5fdbcb921::t_5cc9a3a081c46d 198-200
+tests/scripts.sh
+  s_a810f5fdbcb921::t_d55f50227760b0 235
+  s_a810f5fdbcb921::t_fd227df44b02eb 236
+  s_a810f5fdbcb921::t_eff2c4a95af4e1 247-250
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "53618c2e8628a0e0873a8321ae90306ab14f648d",
+  "prompts": {},
+  "sessions": {
+    "s_a810f5fdbcb921": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "eb92680f-e2e1-4ecc-8f38-5c9d1244d670",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
