@@ -1,0 +1,21 @@
+README.md
+  s_f03c8d22db542b::t_455f36d7ff6af4 34-37,200,210-212,225-240,243-244,267-272,279-283,292,301-304,367-371,402-407,432-434
+agents/coordinator.md
+  s_f03c8d22db542b::t_a075e1a84f1823 123-126,182-184,189-193,198-203,243-254,284-291,298,301-309
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8b6348392b76030fcf02778e50821c012205c23e",
+  "prompts": {},
+  "sessions": {
+    "s_f03c8d22db542b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "96b3f162-0d25-4e4b-8b17-2b5d9af337c2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
