@@ -1,0 +1,21 @@
+hooks/register.tsx
+  s_f03c8d22db542b::t_0c0d9d8b51c5a2 76-77
+tests/fixtures/band-trees.ts
+  s_f03c8d22db542b::t_2fd2e4dd81abfe 277,305,591,619,937,972
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "706adb5c5f71e308b42412a95143cbc8bab389bd",
+  "prompts": {},
+  "sessions": {
+    "s_f03c8d22db542b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "96b3f162-0d25-4e4b-8b17-2b5d9af337c2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
