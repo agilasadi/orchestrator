@@ -1,0 +1,63 @@
+scripts/open-log.sh
+  s_22e4dfc511c5e3::t_932219305eddf0 12-13
+  s_22e4dfc511c5e3::t_a4e0a77d0d0190 49-52,55-56
+agents/coordinator.md
+  s_22e4dfc511c5e3::t_1b3534b2481ead 145-146
+  s_22e4dfc511c5e3::t_9a2f4167e09a45 209-220
+  s_22e4dfc511c5e3::t_c5e5505a542552 61-62
+scripts/goals.sh
+  s_22e4dfc511c5e3::t_1c942a531c0f56 561
+  s_22e4dfc511c5e3::t_345381c0552403 88-90
+  s_22e4dfc511c5e3::t_8d3be12fd6d747 320
+  s_22e4dfc511c5e3::t_b3088f0e603f01 511,518
+  s_22e4dfc511c5e3::t_5e7eca160bd9bb 87
+  s_22e4dfc511c5e3::t_a184ca9ef4fcf5 45-47
+  s_22e4dfc511c5e3::t_a16d53009d3f2e 295-309,311-319,321-323
+  s_22e4dfc511c5e3::t_ba74c5d0a5c8f8 546
+  s_22e4dfc511c5e3::t_0b66d14a5e459f 310
+README.md
+  s_22e4dfc511c5e3::t_038624cc6d3786 222-223
+  s_22e4dfc511c5e3::t_95882216228243 350
+  s_22e4dfc511c5e3::t_876fc24c049324 345-349,351-358
+  s_22e4dfc511c5e3::t_83da0279b25d5c 370,406
+INSTALL.md
+  s_22e4dfc511c5e3::t_2bfdceefab196f 103-104
+assets/ref-templates/README.md
+  s_22e4dfc511c5e3::t_55407836dc93ce 1-27
+assets/ref-templates/decision.md
+  s_22e4dfc511c5e3::t_a71dfa2e89b5bc 1-16
+assets/ref-templates/draft.md
+  s_22e4dfc511c5e3::t_2dd846fac90b4c 1-17
+assets/ref-templates/findings.md
+  s_22e4dfc511c5e3::t_1db480771971b8 1-13
+assets/ref-templates/prs.md
+  s_22e4dfc511c5e3::t_37399b7ce82826 1-13
+assets/ref-templates/questions.md
+  s_22e4dfc511c5e3::t_3d2b7e7eb02856 1-10
+assets/ref-templates/release.md
+  s_22e4dfc511c5e3::t_66c2e2954e586b 1-27
+assets/ref-templates/spec.md
+  s_22e4dfc511c5e3::t_da37059b0dbb29 1-21
+assets/ref-templates/steps.md
+  s_22e4dfc511c5e3::t_6912ccd3a15b22 1-29
+assets/ref-templates/walkthrough.md
+  s_22e4dfc511c5e3::t_80b9f31292f9dc 1-22
+tests/scripts.sh
+  s_22e4dfc511c5e3::t_4713c4497f321e 317-318,361-382,397-402,409-411,413,475-476,483,585-589,625
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6baccc40abb6c79845ed0aa70f74cc8d0e46166a",
+  "prompts": {},
+  "sessions": {
+    "s_22e4dfc511c5e3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "091e2633-bf74-4e79-93d1-a80c53b42273",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
