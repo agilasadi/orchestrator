@@ -1,0 +1,31 @@
+README.md
+  s_f03c8d22db542b::t_14e55cb9588e52 40-41,225-234,256-258,283-284
+agents/coordinator.md
+  s_f03c8d22db542b::t_786e72040b9af9 67,198-204,244-255,322
+assets/ref-templates/README.md
+  s_f03c8d22db542b::t_8e2af7a91570a6 6-9,17-19
+assets/ref-templates/topic.md
+  s_f03c8d22db542b::t_82e9d6ddf8477d 7-18
+scripts/goals.sh
+  s_f03c8d22db542b::t_b4f67e812992c1 58-62,84,348-351,427-434,437,445-449,796-802,804-805,824-825,827
+scripts/topics.sh
+  s_f03c8d22db542b::t_ee15a4d5e7d178 30,543-549
+tests/scripts.sh
+  s_f03c8d22db542b::t_57b30d5b9986d0 30,33-41,443,534-536,538,605,608-611,728-729,734,736-737,740-751,757-758,941-942
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "42918ec8eb2bc96f22e125933c72523c25198277",
+  "prompts": {},
+  "sessions": {
+    "s_f03c8d22db542b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "96b3f162-0d25-4e4b-8b17-2b5d9af337c2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
