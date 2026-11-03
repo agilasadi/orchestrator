@@ -1,0 +1,50 @@
+hooks/reply-check.test.ts
+  s_56d99a6017620b::t_cb132bec000b2b 30-34
+scripts/topics.sh
+  s_56d99a6017620b::t_1115f39dd3a03d 1-706
+  s_56d99a6017620b::t_877609364cd951 707-732
+README.md
+  s_56d99a6017620b::t_72f89f12a18ee8 33-35,198,228-229,248-289,333-334,373-374,410-413,417-418,452-453
+agents/coordinator.md
+  s_56d99a6017620b::t_f9eac5478f45e2 61-63,97-98,179-201,281,284-285
+assets/ref-templates/README.md
+  s_56d99a6017620b::t_47f534047e147c 15-17
+assets/ref-templates/project.md
+  s_56d99a6017620b::t_2564297d651939 1-10
+assets/ref-templates/topic.md
+  s_56d99a6017620b::t_1200b54467c0e6 1-21
+hooks/register.tsx
+  s_56d99a6017620b::t_b807fda973cd67 75-79,687-703,712
+hooks/reply-check.ts
+  s_56d99a6017620b::t_d764da7c17fc85 14,25-26,32,36-38
+scripts/goals.sh
+  s_56d99a6017620b::t_a7a6edb15bda0b 12-16,661-677,679,682,684-688,692,696,700
+scripts/machine-state.sh
+  s_56d99a6017620b::t_e6fc83b015d389 3-4,102-103
+scripts/open-log.sh
+  s_56d99a6017620b::t_43a39b191b1590 57-61
+skills/end/coordinator.md
+  s_56d99a6017620b::t_8002b50b4971fb 27-29
+tests/fixtures/band-trees.ts
+  s_56d99a6017620b::t_f180bffee833d5 261-316,575-630,914-983
+tests/ref-files.test.ts
+  s_56d99a6017620b::t_f61ce4f92319e8 32,149-185
+tests/scripts.sh
+  s_56d99a6017620b::t_c3c7f87014ebc8 9,409,431-434,436,438,440,442,445,448-458,468-469,499,615-616,658-769,771-795
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "03626e198682f015caee5072a5d8445d16d88e23",
+  "prompts": {},
+  "sessions": {
+    "s_56d99a6017620b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "413c9767-4f99-4b82-a983-04ce30785690",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
