@@ -1,0 +1,27 @@
+README.md
+  s_f03c8d22db542b::t_e02249639ac42e 203,242-243,377-380
+hooks/register.tsx
+  s_f03c8d22db542b::t_015486c8e20e54 282-295,398,417
+scripts/goals.sh
+  s_f03c8d22db542b::t_e577f96495c8ac 19-21,690-691,695-700,703-708,710,716,737,751-752
+tests/goals-band.test.ts
+  s_f03c8d22db542b::t_bcf34a011189e2 42-43,1035,1049,1069-1094,1531
+tests/scripts.sh
+  s_f03c8d22db542b::t_48f310de9d0cc1 525-533
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6d32d1587f27642e145eac4aa34304f1b480cee5",
+  "prompts": {},
+  "sessions": {
+    "s_f03c8d22db542b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "96b3f162-0d25-4e4b-8b17-2b5d9af337c2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
