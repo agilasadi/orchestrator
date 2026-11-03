@@ -1,0 +1,23 @@
+agents/coordinator.md
+  s_261a4e633319d8::t_41a4b407e98a6f 44-46
+hooks/relay.test.ts
+  s_261a4e633319d8::t_a982791b84dd7c 23-30
+hooks/relay.ts
+  s_261a4e633319d8::t_3143bbf67ce7b4 17,24-30,32-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b6c66c2ffa02b2ddd08d9de4948680e9deb46207",
+  "prompts": {},
+  "sessions": {
+    "s_261a4e633319d8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "92872b31-d895-4769-8c5f-95bfc9699cc5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
