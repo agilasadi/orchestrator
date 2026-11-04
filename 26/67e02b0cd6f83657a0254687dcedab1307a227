@@ -1,0 +1,55 @@
+tests/goals-band.test.ts
+  s_bac97efeb8c326::t_a9731eadbadc9d 1037,1052-1067
+  s_bac97efeb8c326::t_dd3800045aa759 1068
+scripts/dirs.sh
+  s_bac97efeb8c326::t_fa225a445b025c 26-27,29,32,35
+tests/scripts.sh
+  s_bac97efeb8c326::t_2af16840bf5ea1 532-534
+  s_bac97efeb8c326::t_2c74f67e08412f 529-531
+  s_bac97efeb8c326::t_7224c2037677cf 535-537
+  s_aca4e95fdf6a92::t_6ad275abc4b2e4 420-428,527-528,538-550,1037-1055,1161-1162,1176,1261,1267,1275,1279-1283,1369-1370,1375,1377,1381-1385,1388,1393-1394,1397-1402,1404,1408,1423-1424
+INSTALL.md
+  s_bac97efeb8c326::t_68a8d81c33d0de 103-104
+README.md
+  s_bac97efeb8c326::t_6828e4f4a7b36d 340-342,454-455,468-473,475-477,480,483-489
+agents/coordinator.md
+  s_bac97efeb8c326::t_3a8b68bdedee1c 214,264-268
+assets/ref-templates/README.md
+  s_bac97efeb8c326::t_3871272766dae4 9-14,28-30,45-46
+hooks/register.tsx
+  s_bac97efeb8c326::t_9ce3db04ad545c 384-385,391
+scripts/goals.sh
+  s_bac97efeb8c326::t_3a8c74a9d72840 73,77,360,365,482,487,490
+scripts/open-log.sh
+  s_bac97efeb8c326::t_c1be8b9f2773db 59-67
+scripts/ref-shape.sh
+  s_bac97efeb8c326::t_f56abb3576bc8a 60-98
+scripts/refs-folders.sh
+  s_bac97efeb8c326::t_d5b1a05e36132d 4-10,23,40-42,47,207,209-213
+scripts/topics.sh
+  s_bac97efeb8c326::t_41eea129effc7b 27-29,39-41,75,99,311-318,607,612,865,880-889,935-937
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2667e02b0cd6f83657a0254687dcedab1307a227",
+  "prompts": {},
+  "sessions": {
+    "s_aca4e95fdf6a92": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "agent-ab545d534be976695",
+        "model": "unknown"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    },
+    "s_bac97efeb8c326": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d432ee63-b081-4358-80e2-cfc130b6f489",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
