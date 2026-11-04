@@ -1,0 +1,25 @@
+INSTALL.md
+  s_bac97efeb8c326::t_72042ff5676375 101-104
+README.md
+  s_bac97efeb8c326::t_b27f9d2f05825a 131-132,291-310,339-342,448-456,461-477,479-482,532-533
+agents/coordinator.md
+  s_bac97efeb8c326::t_05749b5aab3b20 23-28,189-190,200-201,212-214,256-265
+assets/ref-templates/README.md
+  s_bac97efeb8c326::t_431e48b3a727da 4-14,26-28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "057470c36ac6d0d043234c7bd7e8b2d2dd86adad",
+  "prompts": {},
+  "sessions": {
+    "s_bac97efeb8c326": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d432ee63-b081-4358-80e2-cfc130b6f489",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
