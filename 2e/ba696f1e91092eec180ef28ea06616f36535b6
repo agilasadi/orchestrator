@@ -1,0 +1,21 @@
+assets/builds-README.md
+  s_8bbc844c48299f::t_46304a4e47a096 18-21
+scripts/switch-build.sh
+  s_8bbc844c48299f::t_da9fbe18bb2fb1 3-4,106-107,109-110,115-117,120-121,131-134,185-203,225-226,248,256-257,272-273,276,278,412-413,438,440-442,546-547,581,585-586,594-595,603-605,610-613,627,679,707-708
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2eba696f1e91092eec180ef28ea06616f36535b6",
+  "prompts": {},
+  "sessions": {
+    "s_8bbc844c48299f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "265a16de-7a27-4b09-979c-153361564bd7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
