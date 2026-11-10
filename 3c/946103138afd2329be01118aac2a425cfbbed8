@@ -1,0 +1,27 @@
+skills/start/SKILL.md
+  s_8bbc844c48299f::t_d0e71609b9311e 22-24,26-29
+hooks/relay-guard.ts
+  s_8bbc844c48299f::t_bd8c1627304bbb 150
+  s_8bbc844c48299f::t_7ac6212c0ce99e 20
+  s_8bbc844c48299f::t_58f92f573e1e9b 128-143
+hooks/relay-guard.test.ts
+  s_8bbc844c48299f::t_39bfc9fc417f9f 85-109
+README.md
+  s_8bbc844c48299f::t_8590d29dc795f1 414-416
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "3c946103138afd2329be01118aac2a425cfbbed8",
+  "prompts": {},
+  "sessions": {
+    "s_8bbc844c48299f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "265a16de-7a27-4b09-979c-153361564bd7",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
