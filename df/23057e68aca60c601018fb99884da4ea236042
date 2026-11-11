@@ -1,0 +1,49 @@
+agents/coordinator.md
+  s_538659d61cc91b::t_ad136cc990a310 3,5,9-32,36-80,87-92,108-132,135,137-146,148,150,153-154,157-160
+  s_538659d61cc91b::t_af0c20f056ff41 161
+skills/end/coordinator.md
+  s_538659d61cc91b::t_6bcbacf7a79dd9 15-16,25,33
+skills/end/SKILL.md
+  s_538659d61cc91b::t_7014a49c22f4d5 11-12
+skills/handoff/SKILL.md
+  s_538659d61cc91b::t_06edddd99624b5 4-6,10-11
+hooks/register.tsx
+  s_538659d61cc91b::t_a58876e999fb0d 682-685
+skills/handoff/coordinator.md
+  s_538659d61cc91b::t_8535edcc3b94d7 3-5,9-15
+skills/causes/coordinator.md
+  s_538659d61cc91b::t_c335c7cd7975c7 13-14,27-29
+.claude-plugin/plugin.json
+  s_538659d61cc91b::t_5f2c33d34d8439 3
+hooks/relay-guard.test.ts
+  s_538659d61cc91b::t_18665177c168ea 153
+skills/switch/SKILL.md
+  s_538659d61cc91b::t_e3efd6efc477fb 11-12
+skills/start/SKILL.md
+  s_538659d61cc91b::t_33a28d3cb279cf 4-7,15-18,22-24,27-33,37-38,40,43-44,49
+skills/causes/SKILL.md
+  s_538659d61cc91b::t_d3dc04acc163a1 10-11
+hooks/relay-guard.ts
+  s_538659d61cc91b::t_1c3c001e9c9e04 171-172
+  s_538659d61cc91b::t_ea7c665a2d284a 180-181
+tests/goals-band.test.ts
+  s_538659d61cc91b::t_02239dea7e04b0 1145-1159
+skills/switch/coordinator.md
+  s_538659d61cc91b::t_3f0b52c9e0ee76 11,15-17,19-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "df23057e68aca60c601018fb99884da4ea236042",
+  "prompts": {},
+  "sessions": {
+    "s_538659d61cc91b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e152b649-4187-41e6-bb18-e9daec477354",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
