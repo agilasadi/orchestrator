@@ -1,0 +1,23 @@
+hooks/register.tsx
+  s_9ea3ed8ab02d4d::t_ef95b508bcca2c 8,102,105-107
+tests/fixtures/band-trees.ts
+  s_9ea3ed8ab02d4d::t_3bdeae8527fd98 361,393,450,465,494,517,540,568,590,618,677,766,779,819,868,907,936,971,1086,1147
+tests/goals-band.test.ts
+  s_9ea3ed8ab02d4d::t_cc99b55024b7c3 305-313,622,628,632-639
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "28112d6ee7cfa6daad41264ab0df6941d194649a",
+  "prompts": {},
+  "sessions": {
+    "s_9ea3ed8ab02d4d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1f5a1528-73a1-4938-adb9-b90c43944fa1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
