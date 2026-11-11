@@ -1,0 +1,19 @@
+hooks/register.tsx
+  s_538659d61cc91b::t_4eb2d8b40b1a4e 885-888
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4aafe116d5ac6c019420aeec11f15c673112741e",
+  "prompts": {},
+  "sessions": {
+    "s_538659d61cc91b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e152b649-4187-41e6-bb18-e9daec477354",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
