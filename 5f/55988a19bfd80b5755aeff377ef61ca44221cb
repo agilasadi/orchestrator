@@ -1,0 +1,25 @@
+hooks/register.tsx
+  s_538659d61cc91b::t_d16c8edba2ebd1 164-165,559-564,932
+hooks/relay-guard.test.ts
+  s_538659d61cc91b::t_b63492779fbfaf 90-91
+hooks/relay-guard.ts
+  s_538659d61cc91b::t_bb51e1b8c37366 149-153,164-165
+skills/start/SKILL.md
+  s_538659d61cc91b::t_c7fa068288696b 44-45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5f55988a19bfd80b5755aeff377ef61ca44221cb",
+  "prompts": {},
+  "sessions": {
+    "s_538659d61cc91b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e152b649-4187-41e6-bb18-e9daec477354",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
