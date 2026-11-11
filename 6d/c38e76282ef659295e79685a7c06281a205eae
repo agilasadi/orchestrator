@@ -1,0 +1,33 @@
+scripts/lanes.sh
+  s_9e4ac47178eaaf::t_a2ccf4a4b3a51a 397-435
+  s_9e4ac47178eaaf::t_2b4dff40124aad 36-40
+  s_9e4ac47178eaaf::t_439fcab09b5b09 380,382
+  s_9e4ac47178eaaf::t_efbdc481cb7259 52-57
+agents/coordinator.md
+  s_9e4ac47178eaaf::t_b4f9e10158648b 136-141
+tests/scripts.sh
+  s_9e4ac47178eaaf::t_1592b44fea9494 1626-1656
+  s_9e4ac47178eaaf::t_309bb026e197c2 9
+scripts/dirs.sh
+  s_9e4ac47178eaaf::t_70782024ea0172 43-46
+README.md
+  s_9e4ac47178eaaf::t_ecd259e014b765 406-425
+  s_9e4ac47178eaaf::t_85473049dfcb7a 554-555
+  s_9e4ac47178eaaf::t_988d4148bacc4e 35-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6dc38e76282ef659295e79685a7c06281a205eae",
+  "prompts": {},
+  "sessions": {
+    "s_9e4ac47178eaaf": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "af883f28-9ff2-49a1-9c49-2e27f40c08a0",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
