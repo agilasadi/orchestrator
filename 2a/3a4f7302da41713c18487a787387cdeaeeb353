@@ -1,0 +1,27 @@
+hooks/lanes.test.ts
+  s_538659d61cc91b::t_4632a51da78a19 109-110
+hooks/lanes.ts
+  s_538659d61cc91b::t_782c23998ab616 146-149,151
+hooks/relay-guard.test.ts
+  s_538659d61cc91b::t_8f484383b7b345 139-142
+hooks/relay-guard.ts
+  s_538659d61cc91b::t_1ed2e2b64be7ef 23-24,113-114
+tests/goals-band.test.ts
+  s_538659d61cc91b::t_11226e946884e9 1755
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2a3a4f7302da41713c18487a787387cdeaeeb353",
+  "prompts": {},
+  "sessions": {
+    "s_538659d61cc91b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e152b649-4187-41e6-bb18-e9daec477354",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
