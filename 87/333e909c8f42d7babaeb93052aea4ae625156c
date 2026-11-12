@@ -1,0 +1,37 @@
+README.md
+  s_97271cb28a4151::t_f242b8ccf263b9 168-171
+hooks/lanes.test.ts
+  s_97271cb28a4151::t_0714e18cf12187 9,52-58
+hooks/lanes.ts
+  s_97271cb28a4151::t_e8b197bbc82a1d 55-64
+hooks/register.tsx
+  s_97271cb28a4151::t_8b3051e5093309 37,49,90,169-171,585,771-775,921-923,933,938-939,954-956
+scripts/lanes.sh
+  s_97271cb28a4151::t_d23a848b72cd0a 10-11,51
+scripts/machine-state.sh
+  s_97271cb28a4151::t_1e639f7db006e6 7,22-25
+skills/end/SKILL.md
+  s_97271cb28a4151::t_47a189f9e964e9 11-13
+skills/end/coordinator.md
+  s_97271cb28a4151::t_d081ae04bf35b2 16-17
+tests/goals-band.test.ts
+  s_97271cb28a4151::t_9d75e747ab8d09 1161,1167,1180-1215,1538-1549
+tests/scripts.sh
+  s_97271cb28a4151::t_8524011adc7556 1118-1123,1583-1584
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "87333e909c8f42d7babaeb93052aea4ae625156c",
+  "prompts": {},
+  "sessions": {
+    "s_97271cb28a4151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7c1c5ed7-5579-4a5c-98da-a141b1ae72e8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
