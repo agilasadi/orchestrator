@@ -1,0 +1,47 @@
+README.md
+  s_97271cb28a4151::t_524d620f73186f 241,260-263,436-441,483-488
+agents/coordinator.md
+  s_97271cb28a4151::t_d5b30a15ab5e7e 40-41,126-127
+hooks/goal-groups.test.ts
+  s_97271cb28a4151::t_62da589891bd97 3,11,15,33-35,38-39,43-45,79-84
+hooks/goal-groups.ts
+  s_97271cb28a4151::t_21fa43e7c6e428 1,40,70-72,75-76
+hooks/parse-goals.test.ts
+  s_97271cb28a4151::t_789cd0876af1c0 13-14,18,25,31,34,38-40
+hooks/parse-goals.ts
+  s_97271cb28a4151::t_08a37eb24b2dc2 1,3,30
+hooks/register.tsx
+  s_97271cb28a4151::t_b59755c1f3d1a6 26,354-358,893
+hooks/relay-guard.test.ts
+  s_97271cb28a4151::t_95b6a2f5ae74e7 141
+scripts/goals.sh
+  s_97271cb28a4151::t_0501c5539d1070 6-10,14-15,45-46,70-72,88,105,203,288,292,576-577,584,586-587,590,597-598,611-612,633-653,665,707-708,727,798-811,813,824-825,831,1427,1449
+skills/end/coordinator.md
+  s_97271cb28a4151::t_c3707415447990 46-47
+tests/fixtures/goals-file.ts
+  s_97271cb28a4151::t_5e0ee3651b8218 16,20-31,42,57
+tests/goals-band.test.ts
+  s_97271cb28a4151::t_1272e101fe4567 47-48,70,73,215-225,230,619-625,627,630-631,633-635,637-638,879,894,1051,1054-1055,1081,1253,1274,1315-1316,1602,1767,1775,1784-1789,1799,1804,1816,1824,1833,1862
+tests/ref-files.test.ts
+  s_97271cb28a4151::t_cc5cdbaa12b70e 19-21,136
+tests/scripts.sh
+  s_97271cb28a4151::t_e5191aaa0af283 153,155,158,160,188,207,218-219,221-222,245-248,278-281,285,287,294,296,298,302-312,334,344,348-349,351,362,389,392,397,414,416,421,425-426,428,479-481,489,508,633-634,968,974-975,977,984,998,1047,1699,1701,1712-1715,1723,1726,1728-1730,1737,1747
+types/index.d.ts
+  s_97271cb28a4151::t_4f02ba022aa5da 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "0c88b3b94b3bae39df6651741b46a33931fb7697",
+  "prompts": {},
+  "sessions": {
+    "s_97271cb28a4151": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7c1c5ed7-5579-4a5c-98da-a141b1ae72e8",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
