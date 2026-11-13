@@ -1,0 +1,25 @@
+.claude-plugin/marketplace.json
+  s_b23765c6734369::t_8c8b654a3171bf 3
+.claude-plugin/plugin.json
+  s_b23765c6734369::t_9b2f6dc47f5cf9 5
+INSTALL.md
+  s_b23765c6734369::t_6a0bc4a19a5a35 78,81-82,113,116,121-122,238
+README.md
+  s_b23765c6734369::t_9477f4be3bcd68 74-75,85,93,574
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8d67ecade0004c4c5a54335dc5b5aadea29f4504",
+  "prompts": {},
+  "sessions": {
+    "s_b23765c6734369": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "470adf42-15d3-4144-b75a-106706695f01",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
