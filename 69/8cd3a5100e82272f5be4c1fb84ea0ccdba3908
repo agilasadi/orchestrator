@@ -1,0 +1,32 @@
+hooks/lanes.test.ts
+  s_bf1a42547b5e95::t_0cec41809b0cbe 92-98
+  s_bf1a42547b5e95::t_082859a76d62fa 99-103
+hooks/lanes.ts
+  s_bf1a42547b5e95::t_0241ceb97d9998 44
+  s_bf1a42547b5e95::t_4565db2321ee7a 128,131-137,140-141
+tests/goals-band.test.ts
+  s_bf1a42547b5e95::t_a5f8d434efa7be 1478-1483
+  s_bf1a42547b5e95::t_fc78f9b86d3c4b 1472-1477
+hooks/register.tsx
+  s_bf1a42547b5e95::t_9b6266f33c2a56 49
+  s_bf1a42547b5e95::t_4804651d98f98e 837
+  s_bf1a42547b5e95::t_0a59c836b15e31 770,773
+  s_bf1a42547b5e95::t_c602feb7806485 779
+  s_bf1a42547b5e95::t_a7939c49747c6d 854
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "698cd3a5100e82272f5be4c1fb84ea0ccdba3908",
+  "prompts": {},
+  "sessions": {
+    "s_bf1a42547b5e95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "83a573a1-17f8-44eb-83e3-69cb206f5ee5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
