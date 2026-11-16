@@ -1,0 +1,49 @@
+scripts/ref-shape.sh
+  s_4125978652397d::t_7922329a3f101b 57,64-87
+  s_4125978652397d::t_639e00db7af459 31
+  s_4125978652397d::t_144e3e74dfd032 1-3,5-7,9
+  s_4125978652397d::t_853739e0b9468f 88-92
+scripts/topics.sh
+  s_4125978652397d::t_eb1d555fd1aa11 440,448-450
+tests/scripts.sh
+  s_4125978652397d::t_326382fe6dffa7 33-38
+  s_4125978652397d::t_ce4377dde47556 448,532-536,549-556,562-563,567,570,573,575-577,589-590,592-596,939,1168-1171
+README.md
+  s_4125978652397d::t_d25d940c18406d 604-609
+assets/ref-templates/README.md
+  s_4125978652397d::t_3b93d9098f2b15 39-41,43-45
+assets/ref-templates/decision.md
+  s_4125978652397d::t_1751883b6976e5 3-7
+assets/ref-templates/findings.md
+  s_4125978652397d::t_7e823cb7ee82dd 3-7
+assets/ref-templates/prs.md
+  s_4125978652397d::t_7a7c1cc6628146 3-7
+assets/ref-templates/questions.md
+  s_4125978652397d::t_d31843c986aada 3-7
+assets/ref-templates/release.md
+  s_4125978652397d::t_d6d3a9ea951652 3-7
+assets/ref-templates/spec.md
+  s_4125978652397d::t_14471dfb647b86 3-7
+assets/ref-templates/topic.md
+  s_4125978652397d::t_50dd3cf4eb4850 3-7
+assets/ref-templates/walkthrough.md
+  s_4125978652397d::t_50e9a455a7e4c4 3-7
+scripts/goals.sh
+  s_4125978652397d::t_941a76f815f57b 87-88,504-507,511
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "54139da2a908ca2ffcccce35f8fa7f1d855eac79",
+  "prompts": {},
+  "sessions": {
+    "s_4125978652397d": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "688899d5-bd6e-4d16-bade-8f02db828ce1",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
