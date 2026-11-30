@@ -1,0 +1,35 @@
+hooks/lanes.ts
+  s_e06e906e2ae84c::t_2720856b2ded71 176-177,181-183
+  s_e06e906e2ae84c::t_33d222988d9a7f 173-175,178-180,186,205
+  s_e06e906e2ae84c::t_d8e18208edb222 170-172
+  s_e06e906e2ae84c::t_746ae779837663 184-185
+  s_e06e906e2ae84c::t_dab1eee7bf18eb 187-189
+  s_e06e906e2ae84c::t_355b9659019ac0 202-204
+  s_e06e906e2ae84c::t_e531e52c84199f 20,80-86,163,165-169,192-195,198-201,207
+agents/coordinator.md
+  s_e06e906e2ae84c::t_75b590136b2383 28-29,51-52
+docs/design-log/DESIGN_LOG.md
+  s_e06e906e2ae84c::t_a60ff048c79026 5-11
+hooks/lanes.test.ts
+  s_e06e906e2ae84c::t_b483d77dc5a753 92-94,96-98,104-105,112,114-135,142,150-165
+hooks/register.tsx
+  s_e06e906e2ae84c::t_5200101be6632d 71,193-198,1188-1198,1204,1232-1234,1236-1238,1240-1241,1243,1247-1256,1313-1318,1320-1321,1324-1327,1331,1384
+tests/goals-band.test.ts
+  s_e06e906e2ae84c::t_f181d8e0c92da2 1042-1044,1542-1545,1551-1554,1558-1571,1573-1598
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "593db753770d4be4eeea4069f2f3b04423410d04",
+  "prompts": {},
+  "sessions": {
+    "s_e06e906e2ae84c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cede4873-efdb-4d78-b0d8-570f0797c36a",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
