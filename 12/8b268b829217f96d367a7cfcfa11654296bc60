@@ -1,0 +1,46 @@
+scripts/lanes.sh
+  s_24f157b7a179c2::t_135fa9edaaea89 303,305-306,308-309,320-324
+  s_24f157b7a179c2::t_c44e18c07d3125 304,307,310-319
+  s_24f157b7a179c2::t_bf07cf974b5598 12-14
+  s_24f157b7a179c2::t_a7725ff0cb872a 325-329,530
+scripts/pick-lane.sh
+  s_24f157b7a179c2::t_c9750312ca67ea 1-61
+  s_24f157b7a179c2::t_ed4e555500e869 62-74
+hooks/register.tsx
+  s_24f157b7a179c2::t_1a891ee945368a 161-163
+  s_24f157b7a179c2::t_b4c16f77521661 884-885,889-894,899-915
+  s_24f157b7a179c2::t_bbfa35b35722ea 916-917
+tests/goals-band.test.ts
+  s_24f157b7a179c2::t_48c25e4e5626ee 1157-1160
+  s_0e537e6a206a51::t_e5fb486113d26c 87-90,252-254,309,1103,1110-1156,1161-1184
+README.md
+  s_24f157b7a179c2::t_e39cb3bcc08085 223-229,572
+docs/design-log/DESIGN_LOG.md
+  s_24f157b7a179c2::t_d5763541d2e9c3 6-16
+tests/scripts.sh
+  s_24f157b7a179c2::t_93bd2dd1eabda0 1582-1650
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "128b268b829217f96d367a7cfcfa11654296bc60",
+  "prompts": {},
+  "sessions": {
+    "s_0e537e6a206a51": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "789b63f2-e335-4930-bfe6-db4d035fb89c",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    },
+    "s_24f157b7a179c2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c9058319-4ec2-4988-ac40-e6d2f3d525f2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
