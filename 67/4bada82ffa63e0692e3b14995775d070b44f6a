@@ -1,0 +1,25 @@
+hooks/register.tsx
+  s_22600b8ae9e19c::t_115a702dc7c1d5 1673-1674
+  s_22600b8ae9e19c::t_9fcb0c721104dd 1682
+  s_22600b8ae9e19c::t_051b6b1655b48d 1752-1761
+README.md
+  s_22600b8ae9e19c::t_298a952c5d70d4 13-14
+tests/goals-band.test.ts
+  s_22600b8ae9e19c::t_1ae0b1a06d5ea1 500,509,511,513,667,743,749-750,782,799,821
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "674bada82ffa63e0692e3b14995775d070b44f6a",
+  "prompts": {},
+  "sessions": {
+    "s_22600b8ae9e19c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d1b6801e-3762-40dc-b3d5-b63f13ff1c91",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
