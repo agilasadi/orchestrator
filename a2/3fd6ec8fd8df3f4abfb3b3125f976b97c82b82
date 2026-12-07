@@ -1,0 +1,28 @@
+scripts/lanes.sh
+  s_dc11baad5166a0::t_dd18eade2d8553 62
+  s_dc11baad5166a0::t_4881b3fc0da12e 303-304,310-319,323,325,328,333-335,342-343
+  s_dc11baad5166a0::t_bb2c09616293b4 33-34
+agents/coordinator.md
+  s_dc11baad5166a0::t_0bfa1157d7d408 23
+  s_dc11baad5166a0::t_086135601a9178 24-26
+tests/scripts.sh
+  s_dc11baad5166a0::t_46a65882d9ed34 1726-1727
+  s_dc11baad5166a0::t_d7400b537fdf50 1712
+  s_dc11baad5166a0::t_5986bc617f0571 1737-1742
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "a23fd6ec8fd8df3f4abfb3b3125f976b97c82b82",
+  "prompts": {},
+  "sessions": {
+    "s_dc11baad5166a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bcb5084d-3987-4bc2-b369-15f0b89bbcf3",
+        "model": "unknown"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
