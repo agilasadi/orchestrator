@@ -1,0 +1,30 @@
+scripts/goals.sh
+  s_dc11baad5166a0::t_2bbad09f968c00 67-69
+  s_dc11baad5166a0::t_6c43906b10ea87 114-119
+  s_dc11baad5166a0::t_d82e21ec34b44a 330-333
+  s_dc11baad5166a0::t_259dca8aa251db 583
+tests/scripts.sh
+  s_dc11baad5166a0::t_cb41601ea8da69 284
+  s_dc11baad5166a0::t_c3c7b695eb520c 304,306-308,313
+  s_dc11baad5166a0::t_153c9e028cdf91 278-283,285-287
+  s_dc11baad5166a0::t_218da8c5b812f4 305
+  s_dc11baad5166a0::t_229d6310eda845 468-470
+README.md
+  s_dc11baad5166a0::t_ee4337615a5cfe 335-337
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "1f0e448297880fe76d624e6779b4102748e6dc70",
+  "prompts": {},
+  "sessions": {
+    "s_dc11baad5166a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bcb5084d-3987-4bc2-b369-15f0b89bbcf3",
+        "model": "unknown"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
