@@ -1,0 +1,38 @@
+README.md
+  s_dc11baad5166a0::t_6f5bf008ced61e 214-215
+agents/coordinator.md
+  s_dc11baad5166a0::t_500975150893d9 23-24
+  s_dc11baad5166a0::t_be1eadfdd9c7f5 22
+scripts/lanes.sh
+  s_dc11baad5166a0::t_79a4ccb2b1213a 312-313
+  s_dc11baad5166a0::t_49481ce5a20620 59-61
+  s_dc11baad5166a0::t_2a2d3d789a589b 287
+  s_dc11baad5166a0::t_ee69d11f34d24e 302-311,314,321-336,338-351
+  s_dc11baad5166a0::t_9d7d62f3ce3a20 315-320
+  s_dc11baad5166a0::t_0618a8e7cc63ea 31-33
+  s_dc11baad5166a0::t_9dc6db3260e8b4 337
+tests/scripts.sh
+  s_dc11baad5166a0::t_f0c6da685142f3 47-53
+  s_dc11baad5166a0::t_d72d3b884079e0 1715
+  s_dc11baad5166a0::t_76163640b1be8b 1705-1714,1717-1723,1726-1730,1736-1739
+  s_dc11baad5166a0::t_b8382e6d4106ee 1716
+  s_dc11baad5166a0::t_5766ada816a793 1724-1725
+  s_dc11baad5166a0::t_ed51104f2ef719 1731-1735,1740
+  s_dc11baad5166a0::t_9e125765168e9a 65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9d7e58efa7249b30e8174e741653b05d0c3b22e3",
+  "prompts": {},
+  "sessions": {
+    "s_dc11baad5166a0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "bcb5084d-3987-4bc2-b369-15f0b89bbcf3",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
