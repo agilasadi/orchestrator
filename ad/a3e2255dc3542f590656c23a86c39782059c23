@@ -1,0 +1,22 @@
+agents/coordinator.md
+  s_3d8e971671ddbc::t_5f82690574c82d 109-112
+  s_3d8e971671ddbc::t_3addb5721c531d 97-98
+docs/design-log/DESIGN_LOG.md
+  s_3d8e971671ddbc::t_bfae74675269e5 6-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ada3e2255dc3542f590656c23a86c39782059c23",
+  "prompts": {},
+  "sessions": {
+    "s_3d8e971671ddbc": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "22146d7c-9a48-4752-8fd6-e8adae2f7299",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
