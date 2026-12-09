@@ -1,0 +1,23 @@
+README.md
+  s_64f48c84a26860::t_f76243cdfa0d8c 397-407
+scripts/goals.sh
+  s_64f48c84a26860::t_1c958870657178 159-164,171-172,188-189,202,1178
+tests/scripts.sh
+  s_64f48c84a26860::t_bc258c65ba9bdc 928-929,932-934,952-961,965
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4a92d6f6fb0044c2a2b1ef107e3695fa76d23699",
+  "prompts": {},
+  "sessions": {
+    "s_64f48c84a26860": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "aefb4336-72ca-4c04-8d10-27183f5f2bf4",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
