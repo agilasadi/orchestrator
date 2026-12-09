@@ -1,0 +1,23 @@
+tests/goals-band.test.ts
+  s_ce4602f747f6aa::t_818b663d4ec625 979
+  s_ce4602f747f6aa::t_204e16c345eeee 1020
+  s_ce4602f747f6aa::t_3838bb7d38faaa 1028
+  s_ce4602f747f6aa::t_a72c47c63759f8 424,427
+  s_ce4602f747f6aa::t_f8ee655e3cb7ee 425-426,428-429
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9d7c2d103469595427e34fc7e06ec6466887be63",
+  "prompts": {},
+  "sessions": {
+    "s_ce4602f747f6aa": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6255d522-eaae-4a58-89d5-9271d2b10378",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
