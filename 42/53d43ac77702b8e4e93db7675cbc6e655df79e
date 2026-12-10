@@ -1,0 +1,25 @@
+README.md
+  s_ca1f7277885a92::t_319974e4ebe817 13,15,43-46,354,418,593,599
+hooks/register.tsx
+  s_ca1f7277885a92::t_46cb06b35269a4 156
+tests/fixtures/band-trees.ts
+  s_ca1f7277885a92::t_335c3d2b5b8f10 269,297,567,595,897,932
+tests/ref-files.test.ts
+  s_ca1f7277885a92::t_24dc0aad25dc04 114-115,168-169,196,208
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4253d43ac77702b8e4e93db7675cbc6e655df79e",
+  "prompts": {},
+  "sessions": {
+    "s_ca1f7277885a92": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c17eb850-d237-4e46-ab5e-46d7671e50ea",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
