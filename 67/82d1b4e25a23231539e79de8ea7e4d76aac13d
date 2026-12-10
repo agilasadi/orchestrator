@@ -1,0 +1,39 @@
+INSTALL.md
+  s_1a318bef49ed95::t_82fa2b62014b31 189-200
+README.md
+  s_1a318bef49ed95::t_4da661b7513eea 495-496,504-509
+agents/coordinator.md
+  s_1a318bef49ed95::t_b37215525b303f 144-154
+assets/session-rules.md
+  s_1a318bef49ed95::t_8eb5cda876bb2c 56-63
+hooks/register.tsx
+  s_1a318bef49ed95::t_3714c11f405a85 1559-1561,1575
+hooks/relay-guard.test.ts
+  s_1a318bef49ed95::t_f8f8167e50a45c 201-204
+hooks/relay-guard.ts
+  s_1a318bef49ed95::t_b253594bde4fb9 31-34,209
+scripts/goals.sh
+  s_1a318bef49ed95::t_1e798c19130849 573-574,577-578
+scripts/topics.sh
+  s_1a318bef49ed95::t_46b8296d09f0be 65-66,95,380,606,608-609,612-613,616-617,622-624,632-633,641-645,650-651,653,655,665-668,675-679,681,684-698,702,704,706-707,714,722-723,729-731,737-740,1042-1043
+tests/goals-band.test.ts
+  s_1a318bef49ed95::t_b02091e1805d95 2451-2466
+tests/scripts.sh
+  s_1a318bef49ed95::t_236e8ed079bb77 618-621,1408-1419,1473,1477-1478,1481-1482,1498-1510,1516-1517,1521,1523-1527,1529-1533,1536-1543,1549-1560
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6782d1b4e25a23231539e79de8ea7e4d76aac13d",
+  "prompts": {},
+  "sessions": {
+    "s_1a318bef49ed95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7eed2ce3-9012-4f2a-8260-31d9a23380cf",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
