@@ -1,0 +1,21 @@
+scripts/topics.sh
+  s_1a318bef49ed95::t_a62a0cde75e5d3 276,673-675,677,679,681-690,714-716,735,737
+tests/scripts.sh
+  s_1a318bef49ed95::t_6679222bbe127b 1484-1488
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "65106a7d154b64f13f687d5a0258308dd5160e23",
+  "prompts": {},
+  "sessions": {
+    "s_1a318bef49ed95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "7eed2ce3-9012-4f2a-8260-31d9a23380cf",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
