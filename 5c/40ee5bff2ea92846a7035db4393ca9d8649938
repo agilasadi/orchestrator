@@ -1,0 +1,25 @@
+hooks/register.tsx
+  s_6769697022c9a5::t_f53276a7115303 195-196
+  s_6769697022c9a5::t_e5a9817f59155c 1649
+  s_6769697022c9a5::t_243afee3d22206 1699
+  s_6769697022c9a5::t_acf831656a49a4 1854
+  s_6769697022c9a5::t_9a41373425da4b 1814
+tests/fixtures/band-trees.ts
+  s_6769697022c9a5::t_f96c7086f7a6b4 316-317,369-370,478-479,549,577,618-619,673-674,791-792,881-882,917-918,1017-1018,1078-1079
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5c40ee5bff2ea92846a7035db4393ca9d8649938",
+  "prompts": {},
+  "sessions": {
+    "s_6769697022c9a5": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "93cc11cc-df4c-4513-922c-e9a990db8734",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
