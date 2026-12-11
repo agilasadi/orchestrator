@@ -1,0 +1,35 @@
+README.md
+  s_923e5126d88111::t_14db8314003443 230-233,638-639
+agents/coordinator.md
+  s_923e5126d88111::t_1103e140dcedba 47-48
+docs/design-log/DESIGN_LOG.md
+  s_923e5126d88111::t_dcdc4509603e70 6-12
+hooks/lanes.test.ts
+  s_923e5126d88111::t_fdd2a52e993c1a 8,199-222
+hooks/lanes.ts
+  s_923e5126d88111::t_1eec68e67286d4 257-265
+hooks/register.tsx
+  s_923e5126d88111::t_0e9f1d7cb58472 45,168,895-896,898,901-902,906,909-910,917-921,924-925,927-929,1308,1463-1476,1478-1480
+scripts/pick-lane.sh
+  s_923e5126d88111::t_386f21e0e062de 2,5-8,16,18-22,43,48-49,68-70,72-80
+tests/goals-band.test.ts
+  s_923e5126d88111::t_f019c58f2255a9 1128,1151-1169,1171,1174,1180,1183,1188-1213,1218-1219,1272-1280
+tests/scripts.sh
+  s_923e5126d88111::t_19a79b7445710f 1940,1942-1953,1955-1956,1958,1960-1961,1963-1966,1971,1973,1988
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "40d8bc9896f050c12d34f78000dc5f865101cb0c",
+  "prompts": {},
+  "sessions": {
+    "s_923e5126d88111": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "553df685-9ccf-4c61-8724-f3ae3d40f451",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
