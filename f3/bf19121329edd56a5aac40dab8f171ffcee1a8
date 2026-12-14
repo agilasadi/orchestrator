@@ -1,0 +1,29 @@
+README.md
+  s_ea96533219c264::t_634c0372904437 33-34,242,244
+agents/coordinator.md
+  s_ea96533219c264::t_eebabcc9ce187b 102-105
+agents/reviewer.md
+  s_ea96533219c264::t_7cadf3136d2c85 4
+docs/design-log/DESIGN_LOG.md
+  s_ea96533219c264::t_5901081813041c 6-11
+hooks/lanes.test.ts
+  s_ea96533219c264::t_82f81d77d9a33a 167-171
+hooks/lanes.ts
+  s_ea96533219c264::t_5f38628a340d05 21
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f3bf19121329edd56a5aac40dab8f171ffcee1a8",
+  "prompts": {},
+  "sessions": {
+    "s_ea96533219c264": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "587c5a4a-8770-404e-b33e-63a792ba24d2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
