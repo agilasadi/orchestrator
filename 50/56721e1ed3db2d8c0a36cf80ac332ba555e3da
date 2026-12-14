@@ -1,0 +1,99 @@
+README.md
+  s_ea96533219c264::t_fa920d51ed96e0 32-34,242-244
+agents/coordinator.md
+  s_ea96533219c264::t_aeb0ffe0dff74d 96-105,196-198
+agents/reviewer.md
+  s_ea96533219c264::t_4286e7110d8fbe 1-21
+docs/design-log/DESIGN_LOG.md
+  s_ea96533219c264::t_63347d80feeec2 6-15
+hooks/deliveries.test.js
+  s_ea96533219c264::t_2d38a5dfde5855 1-49
+hooks/dirs.js
+  s_ea96533219c264::t_6aed67a447b055 1-26
+hooks/dirs.test.js
+  s_ea96533219c264::t_3fd60ebee7e9fb 1-36
+hooks/goal-groups.js
+  s_ea96533219c264::t_be194f0acf058c 1-195
+hooks/goal-groups.test.js
+  s_ea96533219c264::t_cc8545e1b342e8 1-147
+hooks/lanes.js
+  s_ea96533219c264::t_46865c3e43a6fa 1-234
+hooks/lanes.test.js
+  s_ea96533219c264::t_ec7fa05451010e 1-182
+hooks/lanes.test.ts
+  s_ea96533219c264::t_515a3d98b0f459 34-36,45,167-171,179
+hooks/lanes.ts
+  s_ea96533219c264::t_a9264114ceb974 21,78,130-131,140,145,195-201,219
+hooks/note-links.js
+  s_ea96533219c264::t_1b66574716dedb 1-75
+hooks/note-links.test.js
+  s_ea96533219c264::t_09450522299b42 1-70
+hooks/parse-goals.js
+  s_ea96533219c264::t_dd09718b802a8b 1-38
+hooks/parse-goals.test.js
+  s_ea96533219c264::t_b1677ed0e69d49 1-63
+hooks/pictures.js
+  s_ea96533219c264::t_7d681bd102b40d 1-52
+hooks/pictures.test.js
+  s_ea96533219c264::t_c037792b50d138 1-47
+hooks/pressable-text.js
+  s_ea96533219c264::t_37a853cc66ddf5 1-12
+hooks/ref-files.js
+  s_ea96533219c264::t_61d011d64cf340 1-22
+hooks/ref-files.test.js
+  s_ea96533219c264::t_c59951d4da3b2d 1-28
+hooks/register.js
+  s_ea96533219c264::t_f97c3f4be44b5e 1-4052
+hooks/register.tsx
+  s_ea96533219c264::t_792476e70da597 78,294-295,400,1279,1334,1646,1703
+hooks/relay-guard.js
+  s_ea96533219c264::t_1b3e68e02feb66 1-308
+hooks/relay-guard.test.js
+  s_ea96533219c264::t_b5b1e9524c8a22 1-252
+hooks/relay-guard.ts
+  s_ea96533219c264::t_b6df4977a2a522 19-20,201,276
+hooks/relay.js
+  s_ea96533219c264::t_10e3cd041a2a42 1-74
+hooks/relay.test.js
+  s_ea96533219c264::t_73c54e281a588f 1-30
+hooks/reply-check.js
+  s_ea96533219c264::t_54adb64f8310cf 1-139
+hooks/reply-check.test.js
+  s_ea96533219c264::t_a083a50391cd0d 1-166
+hooks/session-title.js
+  s_ea96533219c264::t_289c0cba2d3b44 1-9
+hooks/session-title.test.js
+  s_ea96533219c264::t_abc08f418301fc 1-7
+hooks/slash-token.js
+  s_ea96533219c264::t_d9a281e6dc8965 1-6
+hooks/slash-token.test.js
+  s_ea96533219c264::t_0b2e2bd1128941 1-15
+tests/fixtures/band-trees.js
+  s_ea96533219c264::t_e2991bda1c258d 1-1129
+tests/fixtures/goals-file.js
+  s_ea96533219c264::t_aeed4e10c19e9d 1-62
+tests/goals-band.test.js
+  s_ea96533219c264::t_66560776903e1c 1-6210
+tests/goals-band.test.ts
+  s_ea96533219c264::t_640dcf526381bb 1788-1795
+tests/press-text.test.js
+  s_ea96533219c264::t_63c20d87ee6548 1-192
+tests/ref-files.test.js
+  s_ea96533219c264::t_6eb0328c1a8852 1-497
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "5056721e1ed3db2d8c0a36cf80ac332ba555e3da",
+  "prompts": {},
+  "sessions": {
+    "s_ea96533219c264": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "587c5a4a-8770-404e-b33e-63a792ba24d2",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
