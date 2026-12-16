@@ -1,0 +1,43 @@
+tests/goals-band.test.ts
+  s_8fb0269c885c89::t_8ebf1b8e53b50d 1439,1441,1444-1445,1450-1452
+docs/design-log/DESIGN_LOG.md
+  s_8fb0269c885c89::t_f815030509d9bf 12-14
+scripts/lanes.sh
+  s_8fb0269c885c89::t_743e9668107cf8 11-12
+  s_8fb0269c885c89::t_e399482fa1fdb9 135-144
+tests/scripts.sh
+  s_8fb0269c885c89::t_e48e9b9548eaea 2079-2085
+  s_8fb0269c885c89::t_89da6b1e4d4f4c 1230-1245,2038-2045,2051
+README.md
+  s_8fb0269c885c89::t_788d92c1762f09 141-144,237-240
+agents/coordinator.md
+  s_8fb0269c885c89::t_564ba83edef3fa 54-56,87-88
+assets/session-rules.md
+  s_8fb0269c885c89::t_7ba7f274abccef 119-121
+hooks/register.tsx
+  s_8fb0269c885c89::t_5f2e43a07a5880 967-968,971,973-976,1380
+scripts/open-log.sh
+  s_8fb0269c885c89::t_76deba0652e410 25-30,34,36-56,112
+scripts/tell.sh
+  s_8fb0269c885c89::t_6b573ef66d1710 6-8,35,37,42-44
+skills/start/SKILL.md
+  s_8fb0269c885c89::t_2332f91dc2387b 26-27,42
+skills/tell/SKILL.md
+  s_8fb0269c885c89::t_3e090b77e5933c 58-63,65-66
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "03a1d63be27be42d4a467b499e752506520eb5b1",
+  "prompts": {},
+  "sessions": {
+    "s_8fb0269c885c89": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fc46c9f7-dc2f-43ba-ac31-818999ed8d86",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
