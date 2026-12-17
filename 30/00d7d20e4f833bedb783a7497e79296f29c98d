@@ -1,0 +1,40 @@
+hooks/register.tsx
+  s_d1c1b0d5c93af3::t_f71928141c621c 62
+  s_d1c1b0d5c93af3::t_1c4baba69a42a8 1417
+  s_d1c1b0d5c93af3::t_a1dd095a17cc0a 1368-1383
+agents/coordinator.md
+  s_d1c1b0d5c93af3::t_ee37e0a5353bf2 38-42
+docs/design-log/DESIGN_LOG.md
+  s_d1c1b0d5c93af3::t_18d654e0777b92 6-12
+scripts/topics.sh
+  s_d1c1b0d5c93af3::t_2960bded13b13f 1414
+  s_d1c1b0d5c93af3::t_9d5c9618ab7fa8 1140-1141,1144-1149
+  s_d1c1b0d5c93af3::t_06ff1d8829b371 1142-1143,1150-1152
+  s_d1c1b0d5c93af3::t_9bc2a396240c18 1294
+scripts/question-shape.sh
+  s_d1c1b0d5c93af3::t_f04d3f0ec6abe4 41
+  s_d1c1b0d5c93af3::t_0e7017078820c4 1-40,42-52
+tests/goals-band.test.ts
+  s_d1c1b0d5c93af3::t_68229a11ae9ae9 292-295
+  s_d1c1b0d5c93af3::t_49d64dbb9a19af 1769-1783
+  s_d1c1b0d5c93af3::t_56768441f28762 107-108
+  s_d1c1b0d5c93af3::t_89abba43964e4b 1784-1792
+tests/scripts.sh
+  s_d1c1b0d5c93af3::t_9dbcad672a2566 1418-1448
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3000d7d20e4f833bedb783a7497e79296f29c98d",
+  "prompts": {},
+  "sessions": {
+    "s_d1c1b0d5c93af3": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "dfb64b7e-dc3f-4b86-9bb8-194898a9f417",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
