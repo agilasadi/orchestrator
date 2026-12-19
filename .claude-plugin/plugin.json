@@ -1,0 +1,31 @@
+{
+  "name": "coordinator",
+  "description": "One coordinator per open goal, side by side, and a band above the prompt with the goals",
+  "author": { "name": "agilasadi" },
+  "repository": "https://github.com/agilasadi/orchestrator",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "workspace": {
+      "type": "directory",
+      "title": "Workspace folder",
+      "description": "The folder holding your repositories. Empty: ORCHESTRATOR_WORKSPACE, else the session's folder",
+      "default": ""
+    },
+    "logs": {
+      "type": "directory",
+      "title": "Logs folder",
+      "description": "Where the daily logs go. Empty: ORCHESTRATOR_LOGS, else ~/.claude/orchestrator-logs",
+      "default": ""
+    },
+    "mode": {
+      "type": "string",
+      "title": "Mode",
+      "description": "relay: one session takes every task and the band relays it to one coordinator per goal. shared: every session shows the band, does its own work and adds to the same goals",
+      "options": [
+        "relay",
+        "shared"
+      ],
+      "default": "relay"
+    }
+  }
+}

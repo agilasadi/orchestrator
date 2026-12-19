@@ -1,0 +1,6 @@
+{
+  "name": "orchestrator",
+  "owner": { "name": "agilasadi" },
+  "description": "The coordinator skills and their goals band for Claude Code",
+  "plugins": [{ "name": "coordinator", "source": "./" }]
+}
