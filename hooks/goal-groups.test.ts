@@ -91,11 +91,11 @@ test('reads what a link is off its URL, and leads the name with it', () => {
   expect(linkKind('https://github.com/acme/web/pull/97')).toBe('PR #97')
   expect(linkKind('https://github.com/acme/web/issues/8')).toBe('issue #8')
   expect(linkKind('https://github.com/acme/web/compare/main...feature/x?expand=1')).toBe('compare')
-  expect(linkKind('https://app.clickup.com/t/86cbe8kyc')).toBeNull()
+  expect(linkKind('https://app.clickup.com/t/86d9x7mono')).toBeNull()
   expect(linkKind(null)).toBeNull()
   const monorepo = { ...goal('Monorepo', 'needs you'), link: 'https://github.com/acme/web/pull/97' }
   expect(linkLabel(monorepo)).toBe('PR #97: Monorepo')
-  expect(linkLabel({ ...monorepo, link: 'https://app.clickup.com/t/86cbe8kyc' })).toBe('Monorepo')
+  expect(linkLabel({ ...monorepo, link: 'https://app.clickup.com/t/86d9x7mono' })).toBe('Monorepo')
   expect(linkLabel(goal('Missed bugs', 'needs you'))).toBe('Missed bugs')
 })
 

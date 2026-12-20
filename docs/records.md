@@ -140,7 +140,7 @@ is the time its text last changed:
 with the year when it is not the log's.
 
 ```bash
-topics.sh <log> add 'Leads follow-up' --ticket https://app.clickup.com/t/1247bx08bwb
+topics.sh <log> add 'Leads follow-up' --ticket https://app.clickup.com/t/86d4f2leads
 topics.sh <log> rename 'Leads follow-up' 'Lead alerts'
 topics.sh <log> status 'Leads follow-up' --via 'Open PR' --link https://github.com/acme/web/pull/160 \
   --say 'prototype on UAT since 2 Nov, collecting feedback from vendors'
@@ -199,7 +199,7 @@ Zoe, should accounts get the lead alert email too?
 
 ## Resources
 
-1. Ticket: [1247bx08bwb](https://app.clickup.com/t/1247bx08bwb)
+1. Ticket: [86d4f2leads](https://app.clickup.com/t/86d4f2leads)
 2. PR: [web#160](https://github.com/acme/web/pull/160)
 3. Slack: [the request](https://acme.slack.com/archives/C1/p1)
 
