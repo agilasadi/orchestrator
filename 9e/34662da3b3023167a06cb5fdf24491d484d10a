@@ -1,0 +1,26 @@
+agents/coordinator.md
+  s_03ee3ff2951287::t_43a7e3b2782433 104-106
+  s_03ee3ff2951287::t_b7ed7cb204d868 112
+docs/design-log/DESIGN_LOG.md
+  s_03ee3ff2951287::t_a2d5c336430470 6-14
+docs/how-it-works.md
+  s_03ee3ff2951287::t_b96a4968d97ced 54-56
+README.md
+  s_03ee3ff2951287::t_00aa3e4841c54f 37-39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9e34662da3b3023167a06cb5fdf24491d484d10a",
+  "prompts": {},
+  "sessions": {
+    "s_03ee3ff2951287": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "499dc6a6-9c76-4489-b268-3fae35ce36eb",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "agilasadi <agilasadi.95@gmail.com>"
+    }
+  }
+}
