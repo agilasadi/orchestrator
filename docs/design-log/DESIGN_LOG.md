@@ -3,6 +3,15 @@
 Newest entries at the top. Entries record only rejected alternatives, outside constraints and uncheckable
 invariants; format in `AGENTS.md`, Design log.
 
+### [2026-12-21] Workers build on sonnet; coordinators stay on opus
+**Rejected:** Sonnet on the lane coordinators, because a coordinator's mistake, such as settling what it should have
+asked, reaches the user with nothing in between, while a build first passes a fresh reviewer and, in the user's setup,
+the pre-push review and CI.
+**Constraint:** Cache reads cost the same on opus 5.5 and sonnet 5.5 ($0.20 per MTok) and are about half a builder's
+bill, so the switch saves about a quarter of it ($342 of $1,290 over 24 days). Source: user, from the session
+transcripts.
+**Files:** `agents/coordinator.md`
+
 ### [2026-12-17] Every question passes one shape check
 **Rejected:** A model judging whether a question starts from what the reader knows and places each word where it
 happens, because the user asked for a deterministic check; those points stay in the drafting rule.

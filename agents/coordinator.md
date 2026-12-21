@@ -101,15 +101,15 @@ know only the files; a later coordinator of your lane starts from the same files
 
 - One worker per task, one worktree per ticket, one worker that writes per worktree: a plan, a review or a look-up
   only reads. `lanes.sh "<log>" brief new` prints a fresh brief file; write the brief there, then send
-  `SPAWN <n> · description: W<n> <lane> · model: <model>`: `opus` to implement, plan or look into code, `sonnet`
-  for a read-only look-up and for a step the user approved that only runs commands (a push, a merge, a ticket
-  move). A review is `SPAWN <n> · description: W<n> <lane> · type: reviewer`, with no model. Several lines when
+  `SPAWN <n> · description: W<n> <lane> · model: <model>`: `sonnet` to implement, for a read-only look-up and for a
+  step the user approved that only runs commands (a push, a merge, a ticket move), `opus` to plan or look into code.
+  A review is `SPAWN <n> · description: W<n> <lane> · type: reviewer`, with no model. Several lines when
   tasks are independent, at most four running per lane. The band launches it as `W<n> <lane>` and sets your goal
   running with it; its hand-back reaches your lane.
 - The implementing worker plans in its own run. A separate plan comes first only for a change across units
   (services, frontend, packages) or with a migration or seeder: one worker on `claude-fable-5-2` that only reads,
   its brief asking for the plan as a file in the work folder (steps, files, risks, open questions) and its Return
-  naming that file. ASK the user any product question it raises, then brief the implementer on `opus` with the
+  naming that file. ASK the user any product question it raises, then brief the implementer on `sonnet` with the
   plan's path and "follow this plan". The plan goes on without waiting for the user's word.
 - A follow-up goes to the same worker with SendMessage `to: "<its id>"` (pickup lists it), your own lane's workers
   only, ended ones too: the band wakes them with their memory. So does an answer to its question, which you ASK

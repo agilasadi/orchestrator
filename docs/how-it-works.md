@@ -51,8 +51,9 @@ Three parts, each with its own loop:
   PR the goal and the notes' TODO link, read from gh, with a merged or closed one flagged), do the goal's
   bookkeeping, brief its workers, verify what returns and end with `idle`. They never launch an agent: inside an
   agent the Agent tool would block them until the child ends.
-- **The workers** (`agents/worker.md`, background agents on opus to implement, Fable 5.2 for a plan across units,
-  sonnet for a read-only look-up or an approved push or merge, as the lane's `SPAWN` line asks; `agents/reviewer.md`,
+- **The workers** (`agents/worker.md`, background agents on sonnet to implement or for a read-only look-up or an
+  approved push or merge, opus to plan or look into code, Fable 5.2 for a plan across units, as the lane's `SPAWN`
+  line asks; `agents/reviewer.md`,
   Fable 5.2 at medium effort, for a review) each read one brief from `briefs/` under the logs folder
   and report once. Their description, `W<n> <lane>`, takes their
   result back to their lane; `.agents.tsv` beside the logs lists them, rewritten by the relaying session's band.

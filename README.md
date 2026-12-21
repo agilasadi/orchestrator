@@ -34,9 +34,9 @@ You give one Claude Code session your tasks for the day, and the plugin takes it
 - **Mods allowed.** An organization setting can turn them off, and then the plugin does not load.
 - **Terminal or VS Code for the full band.** The desktop app works too, but there a goal is copied by clicking its
   reason, so a goal without one cannot be copied.
-- **An account with these models**, which the plugin's agents run on: Opus (coordinators and workers), Fable 5.2
-  (reviews, and plans for changes across units), Sonnet (look-ups, approved pushes and merges) and Haiku (picking
-  the goal a message is about).
+- **An account with these models**, which the plugin's agents run on: Opus (coordinators, and workers that plan or
+  look into code), Sonnet (workers that build, look-ups, approved pushes and merges), Fable 5.2 (reviews, and plans
+  for changes across units) and Haiku (picking the goal a message is about).
 - **git and bash.** Optional: `gh` signed in, to remove worktrees whose PR is merged; `docker`, `lsof` and `jq`,
   for `/coordinator:switch`.
 - **Read access to this repository**, which is private: its owner grants it. Your git credential for github.com
